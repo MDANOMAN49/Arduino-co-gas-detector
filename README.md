@@ -7,7 +7,7 @@ A low-cost (~$20), open-source IoT safety device designed to detect Carbon Monox
 ---
 
 ### Demo Video
-
+https://github.com/user-attachments/assets/b9fad2e3-cd8e-404e-9679-f5c407cc7d6a
 ---
 
 ### How It Works
