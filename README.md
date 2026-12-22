@@ -3,12 +3,10 @@
 A low-cost (~$20), open-source IoT safety device designed to detect Carbon Monoxide (CO), LPG, smoke, and propane while monitoring ambient temperature and humidity in real time.
 
 🔗 **[Run Live Simulation on Wokwi](https://wokwi.com/projects/461612485329219585)**  
-📄 **[View Project Presentation](./CO_Detector_Presentation_2.pptx)**
-
+[Presentation Slides (PPTX)](carbon-monoxide-gas-detector-system.pptx)
 ---
 
 ### Demo Video
-https://github.com/user-attachments/assets/4baaab0c-809f-4139-b333-2cec59fa9f24
 
 ---
 
